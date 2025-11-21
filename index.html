@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rukhsar Khan — Portfolio Card</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#ffffff;
+      --accent:#2f7a3e;
+      --muted:#6b7280;
+      --soft:#eef2f7;
+      --glass: rgba(255,255,255,0.06);
+      font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(180deg,#081024 0%, #0d1a2a 60%);
+      color:var(--soft);
+      padding:32px;
+    }
+    .card{width:900px;max-width:96vw;background:rgba(255,255,255,0.02);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:320px 1fr;border:1px solid rgba(255,255,255,0.04);}
+    .left{padding:28px;background:linear-gradient(180deg,#dff0ff,#cfe9ff);color:#0b1420;display:flex;flex-direction:column;gap:18px;align-items:center;}
+    .photo{width:170px;height:170px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:44px;color:#16406a;overflow:hidden;border:6px solid rgba(255,255,255,0.6);}
+    .name{text-align:center;}
+    .name h1{margin:0;font-size:22px;letter-spacing:1px;}
+    .role{margin-top:6px;font-size:13px;color:#0f3b58;font-weight:600;}
+    .contact{width:100%;background:rgba(255,255,255,0.12);padding:12px;border-radius:10px;color:#02283a;}
+    .contact a{color:inherit;text-decoration:none;display:flex;gap:10px;align-items:center;font-size:13px;margin:6px 0;}
+    .meta{width:100%;font-size:13px;color:#083247;line-height:1.45;background:rgba(255,255,255,0.03);padding:12px;border-radius:10px;}
+    .right{padding:28px;}
+    .section{margin-bottom:18px;border-left:6px solid var(--accent);padding-left:14px;border-radius:8px;padding-top:12px;padding-bottom:12px;}
+    .section h3{margin:0 0 8px 0;font-size:16px;color:var(--soft);}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;}
+    .chip{background:rgba(255,255,255,0.03);color:var(--soft);padding:7px 10px;border-radius:10px;font-size:13px;}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="left">
+      <div class="photo">RK</div>
+      <div class="name">
+        <h1>Rukhsar Khan</h1>
+        <div class="role">B.Sc. IT • Dental Assistant</div>
+      </div>
+      <div class="contact">
+        <a href="tel:+919619300574">📞 +91 9619300574</a>
+        <a href="mailto:rukhsarkhan786000.000@gmail.com">📧 rukhsarkhan786000.000@gmail.com</a>
+        <p style="font-size:12px;">📍 Bharti Nagar, Antophill, Mumbai - 400037</p>
+      </div>
+      <div class="meta">
+        <strong>Profile</strong><br>
+        I am working as a Dental Assistant (1 year). Currently pursuing B.Sc. IT. I combine healthcare experience with IT skills like HTML, C, Python, SQL to support patient care and digital workflows.
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="section">
+        <h3>Education</h3>
+        <p><strong>Mumbai University</strong> — B.Sc. IT (2024–2025)</p>
+        <p><strong>HSC:</strong> Guru Nanak School GTB Nagar (2022–2024)</p>
+      </div>
+
+      <div class="section">
+        <h3>Work Experience</h3>
+        <ul>
+          <li>Assisted in dental procedures ensuring patient comfort.</li>
+          <li>Managed records & appointments using dental software.</li>
+          <li>Educated patients on hygiene & post‑operative care.</li>
+          <li>Worked with dentists/hygienists improving workflow.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Skills</h3>
+        <div class="skills">
+          <div class="chip">HTML</div><div class="chip">CSS</div><div class="chip">Java</div>
+          <div class="chip">C</div><div class="chip">Python</div><div class="chip">SQL</div>
+          <div class="chip">MS Access</div><div class="chip">Patient Care</div><div class="chip">Healthcare IT</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
